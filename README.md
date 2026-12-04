@@ -292,6 +292,7 @@ Suggested paths:
 - [Product Hunt](https://www.producthunt.com/)
 - [r/SaaS](https://www.reddit.com/r/SaaS)
 - [Indie Hackers](https://www.indiehackers.com/)
+- [RadarMakers](https://radarmakers.com) — free launch catalog where indie makers list products and visitors rate and comment
 
 ---
 
