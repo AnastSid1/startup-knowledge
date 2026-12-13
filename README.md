@@ -195,6 +195,7 @@ Suggested paths:
 - [Venture Deals — Brad Feld & Jason Mendelson](https://www.venturedeals.com/)
 - [YC Library — fundraising](https://www.ycombinator.com/library)
 - [Pitch deck collections](https://www.chagency.co.uk/getstartupfunding/) — curated VC pitch decks
+- [First Check Atlas](https://creditable.vc/first-check/lead-investors) — check who led or co-led a pre-seed or seed round against its announcement and find published pitch instructions
 - [Strictly VC](https://strictlyvc.com/) — fundraising and deal-flow news
 
 ---
